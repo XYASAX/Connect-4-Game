@@ -11,5 +11,6 @@
 int main()
 {
 
+    bd[0].board[1][1];
     return 0;
 }
