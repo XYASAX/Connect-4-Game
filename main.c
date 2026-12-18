@@ -11,6 +11,6 @@
 int main()
 {
 
-    bd[0].board[1][1];
+    printf("Hello World");
     return 0;
 }
